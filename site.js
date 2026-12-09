@@ -98,7 +98,11 @@
       ['underexpanded-jet', 'Underexpanded jet: shock diamonds and vortex rings at the start of a supersonic jet.'],
       ['rotor-hover', 'Rotor in hover: LES with an actuator line model of a five-bladed rotor wake.'],
       ['airfoil-stall', 'Airfoil at high angle of attack: separated flow and vortex shedding.'],
-      ['bluff-body-wake', 'Wake of a cylinder aligned with the flow.']
+      ['bluff-body-wake', 'Wake of a cylinder aligned with the flow.'],
+      ['race-car', 'Race car aerodynamics: vortex structures around an open-wheel race car and driver.'],
+      ['quadcopter', 'Quadcopter in hover: tip vortices and wake from four rotors.'],
+      ['delta-wing-lbm', 'Delta wing at high angle of attack, simulated with the lattice Boltzmann method and three levels of grid refinement.'],
+      ['multirotor-acoustics', 'Multirotor acoustics: rotor wake vortices and the radiated acoustic pressure.']
     ];
     let day;
     try {

@@ -102,3 +102,5 @@ footer a{color:#fff}
 .spec{width:100%;border-collapse:collapse;font-size:15px}.spec th,.spec td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}.spec th{font-size:13px;color:var(--mute);font-weight:600}.spec td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .motw-tag{color:#ffb3a8;font-weight:600;margin-right:4px}
 .fig.media video.wide{object-fit:contain;background:#000}
+.logo{display:block;width:min(100%,420px);height:auto;border-radius:10px;margin-bottom:20px}
+.codelogo{display:block;width:120px;height:120px;object-fit:cover;border-radius:50%;margin-bottom:12px}
