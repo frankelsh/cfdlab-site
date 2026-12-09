@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hardware, CFD Lab</title>
+<meta name="claude:search" content="Hardware page of the Technion CFD Lab website listing the lab's NVIDIA GPU computing resources: L40S servers, A100s, RTX 6000 workstations, a linked pair of DGX Spark systems and RTX 5080 desktops, plus the teaching classroom. Shows a photo of the lab's GPU computing room above a table of systems.">
+<meta name="description" content="GPU computing resources of the CFD Lab at the Technion: NVIDIA L40S, A100, RTX 6000, DGX Spark and RTX 5080 systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html">CFD<b>LAB</b></a>
+    <a href="index.html#research">Research</a>
+    <a href="index.html#gallery">Gallery</a>
+    <a href="index.html#codes">Codes</a>
+    <a href="hardware.html" aria-current="page">Hardware</a>
+    <a href="index.html#news">News</a>
+    <a href="index.html#people">People</a>
+    <a href="cfdimpact.html">CFDIMPACT 2027</a>
+  </div>
+</nav>
+
+<header class="hero band">
+  <div class="wrap">
+    <div>
+      <h1>GPU computing</h1>
+      <p>Our solvers run entirely on the GPU, so the lab invests in NVIDIA hardware from desktop cards to multi-GPU servers. The same code runs across all of it, which lets us develop on a workstation and scale up on a server without changes.</p>
+      <div class="facts" style="margin-top:22px">
+        <div><b>18</b><span>Server and workstation GPUs</span></div>
+        <div><b>2</b><span>DGX Spark systems, linked</span></div>
+        <div><b>13</b><span>RTX 5080 GPUs, lab and classroom</span></div>
+      </div>
+    </div>
+    <div>
+      <img class="photo" src="media/gpu-room.jpg" alt="The CFD Lab GPU computing room, with six workstations on a corner desk">
+      <p class="caption">The CFD Lab GPU computing room.</p>
+    </div>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Systems</h2>
+    <div class="scroll">
+      <table class="spec">
+        <thead><tr><th>System</th><th style="text-align:right">GPUs</th><th>Used for</th></tr></thead>
+        <tbody>
+          <tr><td><b>NVIDIA L40S server</b></td><td class="n">8</td><td>Production LES and multi-GPU runs</td></tr>
+          <tr><td><b>NVIDIA L40S server</b></td><td class="n">4</td><td>Production runs and parameter studies</td></tr>
+          <tr><td><b>NVIDIA A100</b></td><td class="n">2</td><td>Double-precision heavy work such as reacting flow</td></tr>
+          <tr><td><b>NVIDIA RTX 6000 workstations</b></td><td class="n">4</td><td>Development, visualization and medium-size runs</td></tr>
+          <tr><td><b>NVIDIA DGX Spark, NVLink pair</b></td><td class="n">2</td><td>Two Grace Blackwell systems with a quarter terabyte of unified memory, for AI, scientific computing and quantum simulation</td></tr>
+          <tr><td><b>NVIDIA RTX 5080</b></td><td class="n">3</td><td>Student development for CFD, AI and machine learning</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note" style="margin-top:14px">We also benchmark our codes on other platforms, including NVIDIA H200, B200 and V100 GPUs.</p>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap split">
+    <div>
+      <h2>Teaching</h2>
+      <p>The Farkas Computer Classroom in the Dan Kahn Mechanical Engineering Building has 10 new desktops with NVIDIA RTX 5080 GPUs. Students use them for hands-on work with GPU-accelerated CFD in courses and tutorials.</p>
+    </div>
+    <div>
+      <h2>Why it matters</h2>
+      <p>Profiling our Hyperion solver on six different GPUs showed that a spec sheet does not predict speed. Data-center GPUs are limited by flux computation, while workstation cards are limited by double-precision math. Having several kinds of hardware lets us match each problem to the right GPU.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <div><strong style="color:#fff">CFD Lab</strong><br>Faculty of Mechanical Engineering<br>Technion, Israel Institute of Technology<br>Haifa, Israel</div>
+    <div><a href="index.html">Home</a><br><a href="cfdimpact.html">CFDIMPACT 2027</a></div>
+    <div>© <span id="year">2026</span> CFD Lab, Technion</div>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
