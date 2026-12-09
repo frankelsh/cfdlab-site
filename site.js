@@ -82,6 +82,42 @@
   }
 
   document.querySelectorAll('svg[data-flow]').forEach(setup);
+  // Movie of the week: changes every Sunday at 00:00 Israel time, cycling through the list
+  const motw = document.getElementById('motw');
+  if (motw) {
+    const movies = [
+      ['hero-cylinder', 'Large eddy simulation of the turbulent wake behind a circular cylinder, with vortex structures colored by velocity.'],
+      ['uq-scramjet', 'UQ scramjet: hydrogen-fueled combustor at an equivalence ratio of 0.8, with fuel plumes in blue and the flame colored by temperature.', 1],
+      ['combustor', 'Rotating detonation engine: temperature and numerical schlieren in an annular detonation combustor.'],
+      ['jet-impingement', 'Supersonic jet impinging on a curved wall, computed with GPU-accelerated compressible LES.'],
+      ['golf-ball', 'Why golf balls have dimples: smooth and dimpled spheres side by side.'],
+      ['compression-ramp', 'Cavity scramjet: shocks and turbulent combustion in a cavity-stabilized scramjet.'],
+      ['reacting-layer', 'Unwrapped rotating detonation engine: the temperature field and detonation front in 2D.'],
+      ['hydrofoil-les', 'Transonic shock buffet: LES of shock buffeting over an airfoil.'],
+      ['jet-flat-vs-concave', 'Flat wall versus concave wall: curvature changes how the Mach disk of an impinging jet oscillates.'],
+      ['underexpanded-jet', 'Underexpanded jet: shock diamonds and vortex rings at the start of a supersonic jet.'],
+      ['rotor-hover', 'Rotor in hover: LES with an actuator line model of a five-bladed rotor wake.'],
+      ['airfoil-stall', 'Airfoil at high angle of attack: separated flow and vortex shedding.'],
+      ['bluff-body-wake', 'Wake of a cylinder aligned with the flow.']
+    ];
+    let day;
+    try {
+      const p = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Jerusalem', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()).split('-');
+      day = Date.UTC(+p[0], +p[1] - 1, +p[2]) / 864e5;
+    } catch (e) { day = Math.floor(Date.now() / 864e5); }
+    const week = Math.floor((day - 3) / 7); // 1970-01-04 was a Sunday
+    const m = movies[((week % movies.length) + movies.length) % movies.length];
+    if (m[0] !== 'hero-cylinder') {
+      motw.poster = 'media/' + m[0] + '.jpg';
+      motw.querySelector('source').src = 'media/' + m[0] + '.mp4';
+      motw.load();
+    }
+    if (m[2]) motw.classList.add('wide');
+    motw.setAttribute('aria-label', m[1]);
+    const cap = document.getElementById('motw-cap');
+    if (cap) cap.textContent = m[1];
+  }
+
   // play muted loops only while visible
   const vids = document.querySelectorAll('video[data-loop]');
   if (reduce) vids.forEach(v => { v.removeAttribute('autoplay'); v.controls = true; });
