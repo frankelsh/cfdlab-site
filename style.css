@@ -104,3 +104,4 @@ footer a{color:#fff}
 .fig.media video.wide{object-fit:contain;background:#000}
 .logo{display:block;width:min(100%,420px);height:auto;border-radius:10px;margin-bottom:20px}
 .codelogo{display:block;width:120px;height:120px;object-fit:cover;border-radius:50%;margin-bottom:12px}
+.brand{display:inline-flex;align-items:center;gap:10px}.brand .mark{height:24px;width:auto}
