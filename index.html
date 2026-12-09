@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CFD Lab, Technion</title>
+<meta name="claude:search" content="Website for the Computational Fluid Dynamics Lab at Technion's Faculty of Mechanical Engineering. Visitors read about research on high-order methods, GPU-accelerated solvers, scientific machine learning and quantum computing, watch simulation movies, and see the lab's codes, people, news, publications and the CFDIMPACT conference. A deep blue hero plays a turbulent cylinder wake simulation.">
+<meta name="description" content="Computational Fluid Dynamics Lab, Faculty of Mechanical Engineering, Technion. High-fidelity numerical methods, GPU-accelerated solvers, scientific machine learning and quantum computing for fluid flow.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html">CFD<b>LAB</b></a>
+    <a href="#research">Research</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#codes">Codes</a>
+    <a href="#news">News</a>
+    <a href="#people">People</a>
+    <a href="#publications">Publications</a>
+    <a href="cfdimpact.html">CFDIMPACT 2027</a>
+  </div>
+</nav>
+
+<header class="hero band">
+  <div class="wrap">
+    <div>
+      <h1>Computational Fluid Dynamics Lab</h1>
+      <p>We build high-fidelity simulation tools for turbulent, reacting and high-speed flows, and we write them to run fast on GPUs. Our work spans large eddy simulation, high-order methods, scientific machine learning and quantum algorithms for CFD.</p>
+      <p>The lab is part of the Faculty of Mechanical Engineering at the Technion, Israel Institute of Technology, in Haifa.</p>
+      <div class="cta">
+        <a class="btn" href="cfdimpact.html">CFDIMPACT 2027</a>
+        <a class="btn ghost" href="#gallery">Watch our simulations</a>
+      </div>
+    </div>
+    <div>
+      <div class="fig media">
+        <video data-loop autoplay muted loop playsinline preload="metadata" poster="media/hero-cylinder.jpg" aria-label="Large eddy simulation of turbulent flow past a circular cylinder, showing vortex shedding in the wake">
+          <source src="media/hero-cylinder.mp4" type="video/mp4">
+        </video>
+      </div>
+      <p class="caption">Large eddy simulation of the turbulent wake behind a circular cylinder, with vortex structures colored by velocity.</p>
+    </div>
+  </div>
+</header>
+
+<section id="research" class="band">
+  <div class="wrap">
+    <h2>Research</h2>
+    <p>For more than 30 years our group has focused on large eddy simulation. Today we combine accurate numerics with modern hardware so that high-fidelity results arrive in minutes or hours, not weeks.</p>
+    <div class="grid">
+      <article class="card"><div class="swatch"></div><h3>High-order methods</h3><p>Discontinuous Galerkin and flux reconstruction schemes for scale-resolving simulation, including stable treatment of shocks and curved geometry. We are currently revisiting the discontinuous Galerkin spectral element method (DGSEM).</p></article>
+      <article class="card"><div class="swatch"></div><h3>GPU acceleration</h3><p>Solvers that run entirely on the GPU, profiled across hardware from a desktop RTX card and NVIDIA DGX Spark to data-center H200 and B200 systems.</p></article>
+      <article class="card"><div class="swatch"></div><h3>Scientific machine learning</h3><p>Physics-informed neural networks for fluid dynamics and Maxwell's equations, compact representations of turbulence, and AI tools that turn a photo into a simulation-ready geometry.</p></article>
+      <article class="card"><div class="swatch"></div><h3>Quantum computing</h3><p>Quantum algorithms for the equations of fluid flow, including quantum PINNs, variational linear solvers and QAOA, developed on GPU-accelerated quantum simulators.</p></article>
+    </div>
+    <p style="margin-top:22px">Applications include combustion and reacting flows, hypersonics and aerothermodynamics, aeroacoustics and jet noise, shock dynamics, cavitation and multiphase flow, rotorcraft, and biological flows.</p>
+  </div>
+</section>
+
+<section id="gallery" class="band alt">
+  <div class="wrap">
+    <h2>Gallery</h2>
+    <p>A selection of simulations from the lab.</p>
+    <div class="gallery">
+      <figure class="wide"><video data-loop muted loop playsinline preload="none" poster="media/uq-scramjet.jpg"><source src="media/uq-scramjet.mp4" type="video/mp4"></video><figcaption><b>UQ scramjet</b>Hydrogen-fueled scramjet combustor at an equivalence ratio of 0.8. Fuel plumes in blue, flame colored by temperature, walls in grey.</figcaption></figure>
+      <figure><video data-loop muted loop playsinline preload="none" poster="media/combustor.jpg"><source src="media/combustor.mp4" type="video/mp4"></video><figcaption><b>Rotating detonation engine</b>Temperature and numerical schlieren in an annular detonation combustor</figcaption></figure>
+      <figure><video data-loop muted loop playsinline preload="none" poster="media/jet-impingement.jpg"><source src="media/jet-impingement.mp4" type="video/mp4"></video><figcaption><b>Supersonic jet impingement</b>Compressible LES of a jet striking a curved wall, with the acoustic field around it</figcaption></figure>
+      <figure><video data-loop muted loop playsinline preload="none" poster="media/jet-flat-vs-concave.jpg"><source src="media/jet-flat-vs-concave.mp4" type="video/mp4"></video><figcaption><b>Flat wall versus concave wall</b>Wall curvature changes how the Mach disk oscillates and can make the tone up to 23 dB louder</figcaption></figure>
+      <figure><video data-loop muted loop playsinline preload="none" poster="media/golf-ball.jpg"><source src="media/golf-ball.mp4" type="video/mp4"></video><figcaption><b>Why golf balls have dimples</b>Smooth and dimpled spheres side by side, with drag coefficients of 0.368 and 0.288</figcaption></figure>
+      <figure><video data-loop muted loop playsinline preload="none" poster="media/compression-ramp.jpg"><source src="media/compression-ramp.mp4" type="video/mp4"></video><figcaption><b>Cavity scramjet</b>Shocks and turbulent combustion in a cavity-stabilized scramjet</figcaption></figure>
+      <figure><video data-loop muted loop playsinline preload="none" poster="media/reacting-layer.jpg"><source src="media/reacting-layer.mp4" type="video/mp4"></video><figcaption><b>Unwrapped rotating detonation engine</b>Two-dimensional unwrapped RDE, showing the temperature field and detonation front</figcaption></figure>
+      <figure><video data-loop muted loop playsinline preload="none" poster="media/underexpanded-jet.jpg"><source src="media/underexpanded-jet.mp4" type="video/mp4"></video><figcaption><b>Underexpanded jet</b>Shock diamonds and vortex rings at the start of a supersonic jet</figcaption></figure>
+      <figure><video data-loop muted loop playsinline preload="none" poster="media/bluff-body-wake.jpg"><source src="media/bluff-body-wake.mp4" type="video/mp4"></video><figcaption><b>Bluff-body wake</b>Vorticity in the wake of a cylinder aligned with the flow</figcaption></figure>
+      <figure><video data-loop muted loop playsinline preload="none" poster="media/airfoil-stall.jpg"><source src="media/airfoil-stall.mp4" type="video/mp4"></video><figcaption><b>Airfoil at high angle of attack</b>Separated flow and vortex shedding over a wing section</figcaption></figure>
+      <figure><video data-loop muted loop playsinline preload="none" poster="media/hydrofoil-les.jpg"><source src="media/hydrofoil-les.mp4" type="video/mp4"></video><figcaption><b>Transonic shock buffet</b>LES of shock buffeting over an airfoil on an unstructured mesh</figcaption></figure>
+      <figure><video data-loop muted loop playsinline preload="none" poster="media/rotor-hover.jpg"><source src="media/rotor-hover.mp4" type="video/mp4"></video><figcaption><b>Rotor in hover</b>LES with an actuator line model of a five-bladed rotor wake</figcaption></figure>
+      <figure><img src="media/airfoil-wake.jpg" alt="Turbulent wake behind the ROBIN helicopter fuselage" loading="lazy"><figcaption><b>ROBIN helicopter fuselage</b>Turbulent wake structures behind the ROBIN fuselage on a 650 by 200 by 200 grid</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="codes" class="band">
+  <div class="wrap">
+    <h2>Codes</h2>
+    <p>The lab develops its own GPU-native research codes.</p>
+    <div class="grid">
+      <article class="card"><h3>PRISM</h3><p>A unified framework that covers everything from low-speed, nearly incompressible flows to compressible flows with strong shocks.</p><span class="tag">GPU</span><span class="tag">All speeds</span></article>
+      <article class="card"><h3>Hyperion</h3><p>A solver for high-speed aerothermodynamics and reacting flow. It runs entirely on the GPU and has been benchmarked on six NVIDIA GPUs, from the RTX 5070 Ti to the H200.</p><span class="tag">GPU</span><span class="tag">Reacting flow</span><span class="tag">Hypersonics</span></article>
+      <article class="card"><h3>PINNACLE</h3><p>An open-source framework for classical and quantum physics-informed neural networks, with multi-GPU training built in. <a href="https://lnkd.in/dXX6qfwi">Read the paper</a></p><span class="tag">Open source</span><span class="tag">PyTorch</span><span class="tag">Quantum</span></article>
+    </div>
+  </div>
+</section>
+
+<section id="news" class="band alt">
+  <div class="wrap">
+    <h2>News</h2>
+    <ul class="news">
+      <li><time>Dec 2026</time><div><h3>What really limits a GPU in CFD</h3><p>We ran the same Hyperion case on six NVIDIA GPUs. Data-center cards are limited by flux computation, while workstation and gaming cards are limited by double-precision math. The H200 was about 2 times faster than the A100 and about 5 times faster than the RTX 5070 Ti.</p></div></li>
+      <li><time>Nov 2026</time><div><h3>New GPUs for the lab</h3><p>Three NVIDIA RTX 5080 GPUs joined the lab for CFD, AI and wherever the two meet.</p></div></li>
+      <li><time>Nov 2026</time><div><h3>From a photo to a flow field in 70 minutes</h3><p>Starting from NASA's famous schlieren photo of two T-38s flying supersonic, we used AI to build the geometry and ran an immersed boundary simulation of 31 million cells on 4 GPUs. The computed shocks line up closely with the photo.</p></div></li>
+      <li><time>Nov 2026</time><div><h3>Keynote at the Israel Symposium on Computational Mechanics</h3><p>Prof. Frankel opened the CFD session of the 56th symposium at Tel Aviv University with "From Takeoff to Hypersonics and Beyond: Traversing the Flight Envelope with High Performance CFD."</p></div></li>
+      <li><time>Aug 2026</time><div><h3>Concave walls make supersonic jets scream louder</h3><p>Our arXiv paper on supersonic jet impingement shows that narrow concave surfaces amplify the main tone by up to 23 dB compared with a flat wall. <a href="https://lnkd.in/ddVjR4_J">Read the paper</a></p></div></li>
+      <li><time>Jul 2026</time><div><h3>Gaussian fields for turbulence</h3><p>A new paper in Computers &amp; Fluids on representing turbulent flow with Gaussian fields for compression and scale separation. <a href="https://lnkd.in/dCMUXQFj">Read the paper</a></p></div></li>
+      <li><time>Jun 2026</time><div><h3>Two DGX Sparks, linked</h3><p>A second NVIDIA DGX Spark and an NVLink connection give the lab two Grace Blackwell systems with a quarter terabyte of unified memory on a desk.</p></div></li>
+      <li><time>Apr 2026</time><div><h3>PINNACLE released</h3><p>Our open-source framework for classical and quantum physics-informed neural networks is now available, along with the paper describing it.</p></div></li>
+      <li><time>Apr 2026</time><div><h3>NVIDIA Quantum Day</h3><p>Prof. Frankel presented the lab's work on quantum computing for CFD in the session "The Supercomputer in the Lab: Rapid Quantum Development With NVIDIA DGX Spark."</p></div></li>
+      <li><time>Feb 2026</time><div><h3>Hypersonic RANS with transition</h3><p>Driven by industry partners, we are running GPU-accelerated RANS of transitional hypersonic compression-ramp flows that finish in minutes.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="people" class="band">
+  <div class="wrap">
+    <h2>People</h2>
+    <div class="split">
+      <div>
+        <div class="person" style="margin-bottom:14px"><div class="avatar">SF</div><div><h3 style="margin:0">Prof. Steven Frankel</h3><p class="note" style="margin:0">Rosenblatt Professor of Mechanical Engineering</p></div></div>
+        <p>Steven Frankel joined the Technion in 2013 after 20 years as a professor of mechanical engineering at Purdue University. He earned his BS and PhD at the University at Buffalo, where he was the first PhD student of Peyman Givi, and his MS at North Carolina State University, where he modeled scramjet combustion. During a 2020 to 2021 sabbatical he worked as a quantum computing researcher at Quantum Machines.</p>
+        <p>His research covers high-order numerical methods, subgrid-scale modeling, turbulence, combustion, aeroacoustics, cavitation, biological flows, machine learning and quantum computing.</p>
+      </div>
+      <div>
+        <img class="photo" src="media/dg-course-2019.jpg" alt="Students at workstations in a computer classroom during a discontinuous Galerkin mini-course" loading="lazy">
+        <p class="caption" style="color:var(--mute)">Discontinuous Galerkin mini-course for students at the Technion, July 2019.</p>
+      </div>
+    </div>
+    <h3 style="margin-top:28px">Students and collaborators in recent work</h3>
+    <div class="grid">
+      <div class="card person"><div class="avatar">HC</div><div><h3>Hemanth Chandravamsi</h3><p>GPU-accelerated LES, aeroacoustics</p></div></div>
+      <div class="card person"><div class="avatar">DV</div><div><h3>Dhanush VS Vittal Shenoy</h3><p>Lattice Boltzmann, turbulence representation</p></div></div>
+      <div class="card person"><div class="avatar">ES</div><div><h3>Emilio Semre</h3><p>MSc student, quantum optimization (QAOA)</p></div></div>
+      <div class="card person"><div class="avatar">SP</div><div><h3>Shimon Pisnoy</h3><p>Physics-informed neural networks</p></div></div>
+      <div class="card person"><div class="avatar">ZC</div><div><h3>Ziv Chen</h3><p>Physics-informed neural networks</p></div></div>
+      <div class="card person"><div class="avatar">GS</div><div><h3>Gal Shaviner</h3><p>Physics-informed neural networks</p></div></div>
+      <div class="card person"><div class="avatar">BS</div><div><h3>Boris Shrager</h3><p>Physics-informed neural networks</p></div></div>
+      <div class="card person"><div class="avatar">AG</div><div><h3>Aaron Goldgewert</h3><p>Physics-informed neural networks</p></div></div>
+    </div>
+    <p class="note" style="margin-top:16px">Prospective MSc and PhD students and postdocs are welcome to get in touch.</p>
+  </div>
+</section>
+
+<section id="publications" class="band alt">
+  <div class="wrap">
+    <h2>Selected publications</h2>
+    <ol class="pubs">
+      <li>"Supersonic jet impingement on concave surfaces." With H. Chandravamsi and D. V. S. Vittal Shenoy. arXiv, 2026. <a href="https://lnkd.in/ddVjR4_J">Link</a></li>
+      <li>"Gaussian field representations for turbulent flow: Compression, scale separation, and physical fidelity." With D. V. S. Vittal Shenoy. Computers &amp; Fluids, 2026. <a href="https://lnkd.in/dCMUXQFj">Link</a></li>
+      <li>"PINNACLE: An open-source computational framework for classical and quantum PINNs." With S. Pisnoy, H. Chandravamsi, Z. Chen, G. Shaviner, B. Shrager and A. Goldgewert. 2026. <a href="https://lnkd.in/dXX6qfwi">Link</a></li>
+      <li>Shock propagation through a local constriction, combining experiments and GPU-accelerated LES. With O. Ram, R. Heppner and Y. Gichon. arXiv, 2026. <a href="https://lnkd.in/dxSwMQ6P">Link</a></li>
+      <li>"Assessment of stretched vortex subgrid-scale models for LES of incompressible inhomogeneous turbulent flow." International Journal for Numerical Methods in Fluids, 2012. <a href="http://onlinelibrary.wiley.com/doi/10.1002/fld.3793/abstract">Link</a></li>
+    </ol>
+    <p class="note">A full publication list will be added.</p>
+  </div>
+</section>
+
+<footer id="contact" class="band">
+  <div class="wrap">
+    <div><strong style="color:#fff">CFD Lab</strong><br>Faculty of Mechanical Engineering<br>Technion, Israel Institute of Technology<br>Haifa, Israel</div>
+    <div><a href="https://www.facebook.com/cfdlab">CFDLAB on Facebook</a><br><a href="cfdimpact.html">CFDIMPACT 2027</a></div>
+    <div>© <span id="year">2026</span> CFD Lab, Technion</div>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
