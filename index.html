@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;600&display=swap">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=20261210d">
+<link rel="stylesheet" href="style.css?v=20261210e">
 </head>
 <body>
 <nav class="nav" aria-label="Main">
@@ -65,9 +65,12 @@
         <p class="kicker">Featured research of the month · December 2026</p>
         <h3>GPU-accelerated RANS with immersed boundaries in Hyperion</h3>
         <p>Hyperion, our GPU solver for high-speed flow, now includes a Reynolds-averaged Navier-Stokes (RANS) capability combined with an immersed boundary method (IBM). Because the geometry is immersed in a Cartesian grid rather than wrapped by a body-fitted mesh, a new vehicle can go from CAD to converged flow field without weeks of meshing, and the whole calculation runs on the GPU.</p>
-        <p>The image shows the computed wall heat flux on the HiFiRE-5 elliptic cone, a hypersonic flight-test geometry, on a logarithmic scale.</p>
+        <p>The images show two hypersonic flight-test geometries: the computed wall heat flux on the HiFiRE-5 elliptic cone, and the BOLT configuration computed both laminar and with RANS, side by side.</p>
       </div>
-      <figure class="featured-fig"><img src="media/hifire5-heat-flux.jpg" alt="Wall heat flux on the HiFiRE-5 elliptic cone computed with Hyperion's GPU RANS and immersed boundary method" loading="lazy"></figure>
+      <div class="featured-figs">
+        <figure class="featured-fig"><img src="media/hifire5-heat-flux.jpg" alt="Wall heat flux on the HiFiRE-5 elliptic cone computed with Hyperion's GPU RANS and immersed boundary method" loading="lazy"><figcaption>HiFiRE-5 elliptic cone: wall heat flux</figcaption></figure>
+        <figure class="featured-fig"><img src="media/bolt-laminar-rans.jpg" alt="BOLT geometry: surface pressure and wall heat flux, laminar versus RANS" loading="lazy"><figcaption>BOLT: surface pressure and wall heat flux, laminar (left) versus RANS (right)</figcaption></figure>
+      </div>
     </div>
     <p style="margin-top:22px">Applications include combustion and reacting flows, hypersonics and aerothermodynamics, aeroacoustics and jet noise, shock dynamics, cavitation and multiphase flow, rotorcraft, and biological flows.</p>
   </div>
@@ -441,6 +444,6 @@
     <div>© <span id="year">2026</span> CFD Lab, Technion</div>
   </div>
 </footer>
-<script src="site.js?v=20261210d"></script>
+<script src="site.js?v=20261210e"></script>
 </body>
 </html>
