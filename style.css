@@ -109,3 +109,4 @@ footer a{color:#fff}
 .gallery video{object-fit:contain;background:#000}.fig.media video{object-fit:contain;background:#000}
 .gallery figure.plot video{background:#fff}
 .gallery figure.wide img{aspect-ratio:auto;object-fit:contain;background:#fff}
+.more-news{margin-top:18px}.more-news summary{cursor:pointer;font-weight:600;color:var(--red);padding:8px 0}
