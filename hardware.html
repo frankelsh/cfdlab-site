@@ -76,6 +76,21 @@
 </section>
 
 <section class="band alt">
+  <div class="wrap">
+    <h2>How Hyperion performs on our GPUs</h2>
+    <p>We ran the same Hyperion case on six NVIDIA GPUs and profiled every routine, then measured how the code scales as GPUs are added.</p>
+    <figure style="margin:24px 0 0">
+      <a href="media/gpu-routine-breakdown.jpg"><img class="photo" src="media/gpu-routine-breakdown.jpg" alt="Not All GPUs Are Equal: time per cell per step and share of each routine for H200, A100, RTX PRO 6000, L40S, V100 and RTX 5070 Ti" loading="lazy"></a>
+      <figcaption class="caption" style="color:var(--mute)">Where the time goes. The H200 is about 2 times faster than the A100. Data-center GPUs spend most of each step on convection and viscous fluxes, while workstation and gaming GPUs are held back by double-precision math in transport properties and chemistry.</figcaption>
+    </figure>
+    <figure style="margin:32px 0 0">
+      <a href="media/gpu-scaling.jpg"><img class="photo" src="media/gpu-scaling.jpg" alt="Scaling Across GPUs: weak and strong scaling efficiency of Hyperion on H200, A100, RTX PRO 6000, L40S and V100 from 1 to 8 GPUs" loading="lazy"></a>
+      <figcaption class="caption" style="color:var(--mute)">Weak scaling stays at 98.6% or better on every GPU type up to 8 GPUs, so bigger cases cost almost no extra time. Strong scaling reaches 81 to 87% on 8 GPUs, as GPU-to-GPU communication starts to show when each GPU's slice gets small.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band alt">
   <div class="wrap split">
     <div>
       <h2>Teaching</h2>
